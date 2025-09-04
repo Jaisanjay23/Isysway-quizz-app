@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text">
+    <input type="file" >
+
+    <script>
+        let inp1 = document.getElementsByTagName("input")[0]
+        let inp2 = document.getElementsByTagName("input")[1]
+
+        let form = new FormData()
+
+         
+
+        function run(){
+              form.append("name",inp1.value)
+              form.append("logo",inp2.files[0])
+
+            fetch("http://localhost:7000/admin/course/uploadcourse",{
+            method:"POST",
+            headers:{
+                authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwZXJzb25fdHlwZSI6IkFETUlOIiwiaWF0IjoxNzUxMjY1Nzc5LCJleHAiOjE3NTEyNzY1Nzl9.Li5INgS4dzBSzEyhB323ggEixlkIcvEsDSDyM9LVsYo"
+            },
+            body:form
+        }).then((v)=>{
+            v.json().then((v)=>{
+                console.log(v)
+            })
+        })
+
+        form.delete("logo")
+        
+        }
+
+    </script>
+    <button onclick="run()">run</button>
+</body>
+</html>

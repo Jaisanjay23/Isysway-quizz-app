@@ -1,0 +1,48 @@
+/* CSS for Isysway.jsx */
+
+#entry .title{
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+    background-color: rgb(255, 0, 60);
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+#entry .title b{
+    color:white;
+    font-size: 2.2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 400;
+}
+
+#entry .persontype{
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    background-color: rgba(139, 176, 255, 0.21);
+}
+#entry .persontype b{
+    font-size: 1.3rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 600;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    color: white;
+    background-color: rgb(46, 0, 199);
+    border-radius: 50px;
+    transition: 0.5s border-radius, 0.5s background-color, 0.5s color;
+}
+#entry .persontype b:hover{ 
+    background-color: rgb(102, 0, 255) !important;
+    color: white !important;
+    border-radius: 10px;
+    cursor: pointer;
+}
+#entry .persontype b:nth-of-type(2){ 
+    margin-left: 13px;
+    color: black;
+    background-color: rgb(255, 255, 255);
+}
+

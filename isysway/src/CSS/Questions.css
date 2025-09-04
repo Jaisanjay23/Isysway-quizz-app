@@ -1,0 +1,77 @@
+#questions{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    width: 85%;
+    background-color: rgba(150, 200, 235, 0.112);
+    border-radius: 12px;
+    counter-reset: si_no;
+}
+
+#questions  p{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 500;
+    color: rgb(37, 37, 37);
+    font-size: 1.5rem;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+#questions  p::before{
+    counter-increment: si_no;
+    content: counter(si_no)". ";
+    display: inline;
+    font-weight: 600;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1.5rem;
+}
+
+/* css for local option component */
+#questions div{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 30px;
+}
+#questions section{
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+#questions div input{
+    width: 17px;
+    height: 17px;
+    margin-right: 10px;
+}
+#questions div label{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 500;
+    font-size: 1.2rem;
+    color: rgb(4, 4, 237);
+    cursor: pointer;
+}
+
+#questions div label:hover{
+    color: rgb(252, 0, 88);
+}
+
+/* for submit button in #questions */
+ #questions button{
+    border: none;
+    background-color: rgb(255, 0, 55);
+    outline: none;
+    align-self: center;
+    margin-top: 13px;
+    border-radius: 12px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1.3rem;
+    color: white;
+    padding: 9px;
+    width: 35%;
+    transition: 0.5s background-color;
+    cursor: pointer;
+ }
+
+ #questions button:hover{
+    background-color: blue;
+ }
